@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="Roman to Arab/Roman to Arab.vcxproj" />
+  <Project Path="Roman to Arab/Roman to Arab.vcxproj" Id="25857388-8538-4d50-881a-7ba0231947b1" />
 </Solution>
